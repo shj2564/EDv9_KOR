@@ -62,6 +62,10 @@
 - Stage488 후보 정적 빌드 및 일부 런타임 실패, Stage491/492 작업 로그에서 데이터 로딩 오류 코드 2 캡처 보고. 신형 관리자 무인 설치 배포본은 **완성·실작동 검증을 확인하지 못함**. [Stage488 QA](https://github.com/shj2564/Easy_Sysprep/blob/main/qa/STAGE488_NATIVE_ADMIN_CANDIDATE_RELEASE_GATE_20261103.md).
 - 상세 구현 사실·안전 기준은 ES5P 저장소에서 별도로 보존/갱신하고, EDv9 문서에 ES5P 기능을 섞어 쓰지 않는다.
 
+## F. Library 폴더 전수 자료 인벤토리
+
+[ChatGPT Library 자료 파일명·크기·항목 ID 전수 목록](LIBRARY_ASSET_INVENTORY.md) — 2026-12-02 기준 폴더 목록 조회 42개, **내용 검증이 아닌 REFERENCE 탐색용**. 실제 최신 EXE/ISO 판단은 1126 최종 QA 문서 기준.
+
 ## F. 자료 보존 정책 및 범위
 
 - Library `/EDv9_한글패치/`에서 2026-12-02 목록 조회 기준 **40개 항목** 확인(스크린샷, 26v4/26v5 EXE, ZIP, 패처, ISO 빌더 등). **최신 1126 ISO가 Library에 직접 올라가 있다는 증거는 없음**; 현재 확정 원본 위치는 SoNG-HoME 로컬 경로와 GitHub의 QA/해시 기록.
