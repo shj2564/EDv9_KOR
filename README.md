@@ -46,7 +46,24 @@ EDv9 / 万能驱动9 한국어 CLEAN OFFLINE 패치 프로젝트입니다.
 
 현재 작업 상태는 [docs/PROJECT_STATE.md](docs/PROJECT_STATE.md)를 참고하세요.
 
-## FINAL release
+## 현재 최신 검증 배포 — 2026-11-26 ISO Guard
+
+**EDv9 26v5 / 9.0.2609.20009 Korean CLEAN OFFLINE No-Residue + Settings Persistence + 26v4 안내 팝업 + RAW ISO 전체 무결성 검사**.
+
+- 배포 ISO: `EDv9_26v5_KO_CLEAN_ISO_GUARD_FINAL_20261126.iso`
+- ISO 크기: **11,954,364,416 bytes** / SHA-256: `5BBC9660344BC655D0255DE0DADE2B365C1D0FFE598144B18D6DBD0189C10803`
+- ISO 내부 EXE: `EDv9_x64_KO_CLEAN.exe` / **25,555,480 bytes** / SHA-256: `E43E8EEFBB03E6B85621B9A472A7EFF4679CF23952C710876558D84F849CBE12`
+- 26v4 제작자 안내 + CLEAN OFFLINE 보안 안내 팝업 재현, ISO 정상 실행·1바이트 변조 차단 모두 Windows 11 격리 VM 실동작 **PASS**.
+- 사용: **ISO 마운트 → 가상 DVD 내부 EXE 관리자 실행**. ISO 밖으로 복사한 단독 EXE 실행과 변조 ISO는 차단되는 것이 정상 동작.
+- 검사 범위의 한계: 1126에서 드라이버 설치 전 과정은 새로 실행하지 않음. SHA 자체 검사는 검사 코드 재작성까지 막는 디지털 서명 방어는 아님.
+
+**[11월 26일 최신 ISO 해시·설치법·실동작 QA 상세](docs/EDv9_26v5_POPUPS_ISO_GUARD_FINAL_20261126.md)**
+
+**[프로젝트 기준 상태·이전판과의 차이](docs/PROJECT_STATE.md)**
+
+---
+
+## 이전 확정 릴리스 — 2026-10-01 SettingsSave (보존/롤백용)
 
 EDv9 26v5 / 9.0.2609.20009 Korean CLEAN OFFLINE No-Residue + Settings Persistence
 
@@ -57,7 +74,7 @@ EDv9 26v5 / 9.0.2609.20009 Korean CLEAN OFFLINE No-Residue + Settings Persistenc
 - Previous critical install/completion/cleanup paths: byte-identical preservation from multi-PC runtime-verified FINAL
 - Blog / usage guide: https://blog.naver.com/shj2564/224426811365
 
-### FINAL ISO
+### 당시 FINAL ISO (현재 최신판 아님)
 
 - File: `EDv9_26v5_KO_CLEAN_FINAL.iso`
 - SHA-256: `6AD8DC770FDDB2E27782131B6A2AB4F48C66BB66416C51AE8856EE549C96B536`
@@ -68,4 +85,4 @@ EDv9 26v5 / 9.0.2609.20009 Korean CLEAN OFFLINE No-Residue + Settings Persistenc
 - Validation: PASS
 - Build time: 2026-10-01 19:02:16 KST
 
-The previous ISO hash `F660C0A32E98ECCDDBEABF744B9FB380807F8C42F34551773A19DCD1F33D8261` is obsolete and belongs to the earlier FINAL EXE.
+The previous ISO hash `F660C0A32E98ECCDDBEABF744B9FB380807F8C42F34551773A19DCD1F33D8261` is obsolete and belongs to the earlier FINAL EXE. **2026-10-01 SettingsSave ISO 또한 2026-11-26 ISO Guard판보다 이전 버전임.**
